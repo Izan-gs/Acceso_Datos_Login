@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15dd711f16c0c484e9884aed1bd5150f, type: 3}
+  m_Name: State_Closing
+  m_EditorClassIdentifier: Assembly-CSharp::FSMState
+  enterActions:
+  - {fileID: 11400000, guid: 631eac9cc9c39f942ab04e95842b8eba, type: 2}
+  - {fileID: 11400000, guid: 7c46e908e1686994a9b56a3909ac0b70, type: 2}
+  actions:
+  - {fileID: 11400000, guid: d78af713b0394334ba5c6c65b77b7ec2, type: 2}
+  exitActions: []
+  transitions:
+  - decision: {fileID: 11400000, guid: c0f9f54bf8b5aab42a947ae97f40a4fd, type: 2}
+    trueState: {fileID: 11400000, guid: 1ef792b786b78f04a898a30c0f40b371, type: 2}
+    falseState: {fileID: 0}
+  - decision: {fileID: 11400000, guid: 8489e13c1526e5941bcd24d281844a69, type: 2}
+    trueState: {fileID: 11400000, guid: aafc2b324ec14904c9ce931ab263d705, type: 2}
+    falseState: {fileID: 0}

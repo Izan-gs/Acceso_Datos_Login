@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Languages_String_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: e258fdbbb9ce4e149927a395ff617a43, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1278542389248
+    m_Localized: Default Options
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3061511659520
+    m_Localized: Apply
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39682406993920
+    m_Localized: Play Sound
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39841111068672
+    m_Localized: Apply Unsaved Changes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40033155665920
+    m_Localized: Music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39986741497856
+    m_Localized: Sound Effect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40257479626752
+    m_Localized: Fullscreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40336957493248
+    m_Localized: Windowed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40454020517888
+    m_Localized: Resolution
+    m_Metadata:
+      m_Items: []
+  - m_Id: 41628056539136
+    m_Localized: You have unsaved changes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 41718267629568
+    m_Localized: Save
+    m_Metadata:
+      m_Items: []
+  - m_Id: 41758662971392
+    m_Localized: Discard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 41783530999808
+    m_Localized: Cancel
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

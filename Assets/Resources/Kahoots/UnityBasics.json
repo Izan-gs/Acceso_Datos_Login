@@ -1,0 +1,38 @@
+{
+    "title": "Unity Basics",
+    "questions": [
+        {
+            "statement": "What is a GameObject in Unity?",
+            "answers": [
+                "A basic object in a scene",
+                "A C# method",
+                "A texture",
+                "A physics calculation"
+            ],
+            "correctAnswerIndex": 0,
+            "duration": 30
+        },
+        {
+            "statement": "Which method is called when a script starts?",
+            "answers": [
+                "OnEnable",
+                "Awake",
+                "Start",
+                "Update"
+            ],
+            "correctAnswerIndex": 2,
+            "duration": 20
+        },
+        {
+            "statement": "Which component allows an object to detect collisions?",
+            "answers": [
+                "Transform",
+                "Collider",
+                "Canvas",
+                "Light"
+            ],
+            "correctAnswerIndex": 1,
+            "duration": 30
+        }
+    ]
+}

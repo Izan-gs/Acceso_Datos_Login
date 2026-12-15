@@ -1,0 +1,35 @@
+{
+    "version": 1,
+    "name": "PlayerInputsUI",
+    "maps": [
+        {
+            "name": "Menu",
+            "id": "1ad8468d-5011-40bd-8237-f02dce6d4e80",
+            "actions": [
+                {
+                    "name": "Pause",
+                    "type": "Button",
+                    "id": "c14d0bda-21b2-4ece-8a76-b8d13c2cdad3",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "903d801f-f348-4004-bfc1-19362c365548",
+                    "path": "<Keyboard>/escape",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Pause",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
